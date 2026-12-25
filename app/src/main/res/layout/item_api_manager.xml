@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="6dp"
+    android:background="@drawable/input_dialog_api_input"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingLeft="8dp"
+    android:paddingRight="6dp">
+
+    <TextView
+        android:id="@+id/tvApiMgrUrl"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:ellipsize="middle"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:singleLine="true"
+        android:textColor="@color/dialog_text_primary"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/btnApiMgrUse"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:layout_marginLeft="6dp"
+        android:background="@drawable/button_danmu_setting"
+        android:gravity="center"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:text="使用"
+        android:textColor="@color/dialog_text_primary"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/btnApiMgrDelete"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:layout_marginLeft="6dp"
+        android:background="@drawable/button_danmu_setting"
+        android:gravity="center"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:text="删除"
+        android:textColor="#FFFF8888"
+        android:textSize="12sp" />
+</LinearLayout>

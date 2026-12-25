@@ -1,0 +1,9 @@
+.gradle/
+**/build/
+local.properties
+*.apk
+*.idsig
+*.iml
+.idea/
+.DS_Store
+app/proguardMapping.txt

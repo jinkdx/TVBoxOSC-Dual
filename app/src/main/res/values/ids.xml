@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="settingBack" type="id" />
+    <item name="liveOrientationBtn" type="id" />
+    <item name="llApiManager" type="id" />
+    <item name="tvApiManager" type="id" />
+    <item name="apiMgrCurrent" type="id" />
+    <item name="apiMgrInput" type="id" />
+    <item name="apiMgrAdd" type="id" />
+    <item name="apiMgrPreset" type="id" />
+    <item name="apiMgrList" type="id" />
+    <item name="apiMgrClose" type="id" />
+    <item name="tvApiMgrUrl" type="id" />
+    <item name="btnApiMgrUse" type="id" />
+    <item name="btnApiMgrDelete" type="id" />
+</resources>
